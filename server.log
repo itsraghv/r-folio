@@ -1,0 +1,40 @@
+
+> raghav-portfolio@0.1.0 dev
+> next dev
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /app/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles:
+   * /app/raghav-portfolio/package-lock.json
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+  We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+	- target was set to ES2017 (For top-level `await`. Note: Next.js only polyfills for the esmodules target.)
+	- include was updated to add '.next/dev/types/**/*.ts'
+
+  The following mandatory changes were made to your tsconfig.json:
+
+	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+
+✓ Ready in 700ms
+○ Compiling / ...
+ HEAD / 200 in 6.8s (compile: 6.0s, render: 762ms)
+ GET / 200 in 298ms (compile: 23ms, render: 275ms)
+ GET / 200 in 126ms (compile: 5ms, render: 120ms)
+ GET / 200 in 113ms (compile: 5ms, render: 108ms)
+ GET / 200 in 71ms (compile: 9ms, render: 62ms)
+ GET / 200 in 40ms (compile: 9ms, render: 31ms)
